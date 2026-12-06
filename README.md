@@ -1,6 +1,6 @@
 # **Roadmap**
 
-> **My version of this roadmap:** I'm studying it in **Rust**, and every resource is a **reading** (books, official docs, websites, articles). No videos.
+> **My version of this roadmap:** I'm studying it in **Rust** (with **C++** for concepts Rust doesn't cover, like classic OOP), and every resource is a **reading** (books, official docs, websites, articles). No videos.
 > * **Main** means read this one. **Extra** means use it when the main one doesn't click, or for a second angle.
 > * **(paid)** marks books that cost money. Everything else is free to read online.
 > * Interactive sites (VisuAlgo, SQLBolt, problem judges) count, because they are read-and-do, not watch.
@@ -23,13 +23,16 @@ I studied C++ before, so I'm restarting in Rust. Its official learning material 
     * [ ] Structs
     * **Main:** [The Rust Programming Language](https://doc.rust-lang.org/book/) ("the Book"), chapters 1–9
     * **Extra:** [Rustlings](https://github.com/rust-lang/rustlings) exercises alongside each chapter; [Rust by Example](https://doc.rust-lang.org/rust-by-example/); the [standard library docs](https://doc.rust-lang.org/std/) as a reference; _Programming Rust_, 2nd ed., Blandy, Orendorff & Tindall **(paid)**
-* #### **Object-Oriented Programming (OOP) Paradigm**
-    * [ ] Inheritance _(Rust has no class inheritance: study it as composition plus traits)_
-    * [ ] Encapsulation _(modules and visibility)_
-    * [ ] Abstraction _(traits)_
-    * [ ] Polymorphism _(generics and trait objects)_
-    * **Main:** The Book, chapters 10 (generics, traits) and 18 ("Object-Oriented Programming Features of Rust")
+* #### **Object-Oriented Programming (OOP) Paradigm** _(studied in C++, contrasted with Rust)_
+    Rust has no classes or class inheritance, so I study classic OOP in **C++**, then see how Rust gets the same goals another way.
+    * [ ] Inheritance _(Rust: composition plus traits)_
+    * [ ] Encapsulation _(Rust: modules and visibility)_
+    * [ ] Abstraction _(Rust: traits)_
+    * [ ] Polymorphism _(Rust: generics and trait objects)_
+    * **Main (C++):** [learncpp.com](https://www.learncpp.com/), chapters 14 ("Introduction to Classes", incl. 14.8 on encapsulation), 24 ("Inheritance"), and 25 ("Virtual Functions", incl. 25.7 on abstract base classes and interfaces)
+    * **Main (Rust contrast):** The Book, chapters 10 (generics, traits) and 18 ("Object-Oriented Programming Features of Rust")
     * **Extra:** Rust by Example, Traits section; [Rust Design Patterns](https://rust-unofficial.github.io/patterns/)
+    * _Rule of thumb:_ wherever Rust doesn't really cover a classic concept, study it in C++ and keep the Rust way as the contrast.
 
 ### **Data Structures**
 * #### **Linear**
